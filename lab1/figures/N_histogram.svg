@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#203047" font-size="15">
+<text x="90" y="32" font-size="23" font-weight="600">Распределение N при 2 ≤ b ≤ 50</text>
+<line x1="90" y1="530.00" x2="970" y2="530.00" stroke="#e5e9ef"/>
+<text x="80" y="535.00" text-anchor="end">0</text>
+<line x1="90" y1="499.13" x2="970" y2="499.13" stroke="#e5e9ef"/>
+<text x="80" y="504.13" text-anchor="end">1</text>
+<line x1="90" y1="423.22" x2="970" y2="423.22" stroke="#e5e9ef"/>
+<text x="80" y="428.22" text-anchor="end">10</text>
+<line x1="90" y1="324.48" x2="970" y2="324.48" stroke="#e5e9ef"/>
+<text x="80" y="329.48" text-anchor="end">100</text>
+<line x1="90" y1="222.34" x2="970" y2="222.34" stroke="#e5e9ef"/>
+<text x="80" y="227.34" text-anchor="end">1000</text>
+<line x1="90" y1="119.84" x2="970" y2="119.84" stroke="#e5e9ef"/>
+<text x="80" y="124.84" text-anchor="end">10000</text>
+<rect x="91.00" y="70.00" width="15.25" height="460.00" fill="#24559b"><title>N=0: 30629 точек</title></rect>
+<text x="98.63" y="555" text-anchor="middle">0</text>
+<rect x="108.25" y="151.15" width="15.25" height="378.85" fill="#24559b"><title>N=1: 4951 точек</title></rect>
+<rect x="125.51" y="172.42" width="15.25" height="357.58" fill="#24559b"><title>N=2: 3070 точек</title></rect>
+<rect x="142.76" y="216.79" width="15.25" height="313.21" fill="#24559b"><title>N=3: 1133 точек</title></rect>
+<rect x="160.02" y="221.24" width="15.25" height="308.76" fill="#24559b"><title>N=4: 1025 точек</title></rect>
+<rect x="177.27" y="262.53" width="15.25" height="267.47" fill="#24559b"><title>N=5: 405 точек</title></rect>
+<text x="184.90" y="555" text-anchor="middle">5</text>
+<rect x="194.53" y="278.91" width="15.25" height="251.09" fill="#24559b"><title>N=6: 280 точек</title></rect>
+<rect x="211.78" y="276.30" width="15.25" height="253.70" fill="#24559b"><title>N=7: 297 точек</title></rect>
+<rect x="229.04" y="307.47" width="15.25" height="222.53" fill="#24559b"><title>N=8: 147 точек</title></rect>
+<rect x="246.29" y="309.94" width="15.25" height="220.06" fill="#24559b"><title>N=9: 139 точек</title></rect>
+<rect x="263.55" y="309.94" width="15.25" height="220.06" fill="#24559b"><title>N=10: 139 точек</title></rect>
+<text x="271.18" y="555" text-anchor="middle">10</text>
+<rect x="280.80" y="339.55" width="15.25" height="190.45" fill="#24559b"><title>N=11: 71 точек</title></rect>
+<rect x="298.06" y="318.31" width="15.25" height="211.69" fill="#24559b"><title>N=12: 115 точек</title></rect>
+<rect x="315.31" y="361.48" width="15.25" height="168.52" fill="#24559b"><title>N=13: 43 точек</title></rect>
+<rect x="332.57" y="356.69" width="15.25" height="173.31" fill="#24559b"><title>N=14: 48 точек</title></rect>
+<rect x="349.82" y="378.54" width="15.25" height="151.46" fill="#24559b"><title>N=15: 29 точек</title></rect>
+<text x="357.45" y="555" text-anchor="middle">15</text>
+<rect x="367.08" y="384.91" width="15.25" height="145.09" fill="#24559b"><title>N=16: 25 точек</title></rect>
+<rect x="384.33" y="381.61" width="15.25" height="148.39" fill="#24559b"><title>N=17: 27 точек</title></rect>
+<rect x="401.59" y="396.60" width="15.25" height="133.40" fill="#24559b"><title>N=18: 19 точек</title></rect>
+<rect x="418.84" y="388.48" width="15.25" height="141.52" fill="#24559b"><title>N=19: 23 точек</title></rect>
+<rect x="436.10" y="372.97" width="15.25" height="157.03" fill="#24559b"><title>N=20: 33 точек</title></rect>
+<text x="443.73" y="555" text-anchor="middle">20</text>
+<rect x="453.35" y="378.54" width="15.25" height="151.46" fill="#24559b"><title>N=21: 29 точек</title></rect>
+<rect x="470.61" y="375.67" width="15.25" height="154.33" fill="#24559b"><title>N=22: 31 точек</title></rect>
+<rect x="487.86" y="384.91" width="15.25" height="145.09" fill="#24559b"><title>N=23: 25 точек</title></rect>
+<rect x="505.12" y="378.54" width="15.25" height="151.46" fill="#24559b"><title>N=24: 29 точек</title></rect>
+<rect x="522.37" y="423.22" width="15.25" height="106.78" fill="#24559b"><title>N=25: 10 точек</title></rect>
+<text x="530.00" y="555" text-anchor="middle">25</text>
+<rect x="539.63" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=26: 4 точек</title></rect>
+<rect x="556.88" y="415.78" width="15.25" height="114.22" fill="#24559b"><title>N=27: 12 точек</title></rect>
+<rect x="574.14" y="481.08" width="15.25" height="48.92" fill="#24559b"><title>N=28: 2 точек</title></rect>
+<rect x="591.39" y="415.78" width="15.25" height="114.22" fill="#24559b"><title>N=29: 12 точек</title></rect>
+<rect x="608.65" y="450.21" width="15.25" height="79.79" fill="#24559b"><title>N=30: 5 точек</title></rect>
+<text x="616.27" y="555" text-anchor="middle">30</text>
+<rect x="625.90" y="481.08" width="15.25" height="48.92" fill="#24559b"><title>N=31: 2 точек</title></rect>
+<rect x="643.16" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=32: 4 точек</title></rect>
+<rect x="660.41" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=33: 4 точек</title></rect>
+<rect x="677.67" y="415.78" width="15.25" height="114.22" fill="#24559b"><title>N=34: 12 точек</title></rect>
+<rect x="694.92" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=35: 4 точек</title></rect>
+<text x="702.55" y="555" text-anchor="middle">35</text>
+<rect x="712.18" y="481.08" width="15.25" height="48.92" fill="#24559b"><title>N=36: 2 точек</title></rect>
+<rect x="729.43" y="432.15" width="15.25" height="97.85" fill="#24559b"><title>N=37: 8 точек</title></rect>
+<rect x="746.69" y="443.35" width="15.25" height="86.65" fill="#24559b"><title>N=38: 6 точек</title></rect>
+<rect x="763.94" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=39: 4 точек</title></rect>
+<rect x="781.20" y="481.08" width="15.25" height="48.92" fill="#24559b"><title>N=40: 2 точек</title></rect>
+<text x="788.82" y="555" text-anchor="middle">40</text>
+<rect x="798.45" y="432.15" width="15.25" height="97.85" fill="#24559b"><title>N=41: 8 точек</title></rect>
+<rect x="815.71" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=42: 4 точек</title></rect>
+<rect x="832.96" y="432.15" width="15.25" height="97.85" fill="#24559b"><title>N=43: 8 точек</title></rect>
+<rect x="850.22" y="415.78" width="15.25" height="114.22" fill="#24559b"><title>N=44: 12 точек</title></rect>
+<rect x="867.47" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=45: 4 точек</title></rect>
+<text x="875.10" y="555" text-anchor="middle">45</text>
+<rect x="884.73" y="432.15" width="15.25" height="97.85" fill="#24559b"><title>N=46: 8 точек</title></rect>
+<rect x="901.98" y="423.22" width="15.25" height="106.78" fill="#24559b"><title>N=47: 10 точек</title></rect>
+<rect x="919.24" y="423.22" width="15.25" height="106.78" fill="#24559b"><title>N=48: 10 точек</title></rect>
+<rect x="936.49" y="458.33" width="15.25" height="71.67" fill="#24559b"><title>N=49: 4 точек</title></rect>
+<rect x="953.75" y="499.13" width="15.25" height="30.87" fill="#24559b"><title>N=50: 1 точек</title></rect>
+<text x="961.37" y="555" text-anchor="middle">50</text>
+<text x="90" y="592">N (ось частоты: log10(число точек + 1))</text>
+</g></svg>

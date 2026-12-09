@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="550" viewBox="0 0 920 550">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222" font-size="13">
+<text x="92" y="29" font-size="19">Сокращение интервала: f3, epsilon = 1e-6</text>
+<path d="M 92.00 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 465.00 H 695" stroke="#e5e7eb"/>
+<text x="92.00" y="488" text-anchor="middle">0</text>
+<text x="83" y="469.00" text-anchor="end">7.3e-07</text>
+<path d="M 212.60 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 383.60 H 695" stroke="#e5e7eb"/>
+<text x="212.60" y="488" text-anchor="middle">6.2</text>
+<text x="83" y="387.60" text-anchor="end">1.8e-05</text>
+<path d="M 333.20 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 302.20 H 695" stroke="#e5e7eb"/>
+<text x="333.20" y="488" text-anchor="middle">12.4</text>
+<text x="83" y="306.20" text-anchor="end">0.00046</text>
+<path d="M 453.80 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 220.80 H 695" stroke="#e5e7eb"/>
+<text x="453.80" y="488" text-anchor="middle">18.6</text>
+<text x="83" y="224.80" text-anchor="end">0.012</text>
+<path d="M 574.40 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 139.40 H 695" stroke="#e5e7eb"/>
+<text x="574.40" y="488" text-anchor="middle">24.8</text>
+<text x="83" y="143.40" text-anchor="end">0.29</text>
+<path d="M 695.00 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 58.00 H 695" stroke="#e5e7eb"/>
+<text x="695.00" y="488" text-anchor="middle">31</text>
+<text x="83" y="62.00" text-anchor="end">7.3</text>
+<path d="M 92 58 V 465 H 695" fill="none" stroke="#333"/>
+<text x="393.5" y="521" text-anchor="middle">Итерация</text>
+<text x="22" y="261.5" transform="rotate(-90 22 261.5)" text-anchor="middle">L_k</text>
+<polyline points="92.00,73.07 111.45,90.58 130.90,108.10 150.35,125.61 169.81,143.12 189.26,160.63 208.71,178.14 228.16,195.65 247.61,213.16 267.06,230.67 286.52,248.18 305.97,265.68 325.42,283.19 344.87,300.68 364.32,318.17 383.77,335.63 403.23,353.04 422.68,370.34 442.13,387.45 461.58,404.17 481.03,420.17 500.48,434.91 519.94,447.66" fill="none" stroke="#1965b0" stroke-width="2"/>
+<circle cx="92.00" cy="73.07" r="2.5" fill="#1965b0"/>
+<circle cx="111.45" cy="90.58" r="2.5" fill="#1965b0"/>
+<circle cx="130.90" cy="108.10" r="2.5" fill="#1965b0"/>
+<circle cx="150.35" cy="125.61" r="2.5" fill="#1965b0"/>
+<circle cx="169.81" cy="143.12" r="2.5" fill="#1965b0"/>
+<circle cx="189.26" cy="160.63" r="2.5" fill="#1965b0"/>
+<circle cx="208.71" cy="178.14" r="2.5" fill="#1965b0"/>
+<circle cx="228.16" cy="195.65" r="2.5" fill="#1965b0"/>
+<circle cx="247.61" cy="213.16" r="2.5" fill="#1965b0"/>
+<circle cx="267.06" cy="230.67" r="2.5" fill="#1965b0"/>
+<circle cx="286.52" cy="248.18" r="2.5" fill="#1965b0"/>
+<circle cx="305.97" cy="265.68" r="2.5" fill="#1965b0"/>
+<circle cx="325.42" cy="283.19" r="2.5" fill="#1965b0"/>
+<circle cx="344.87" cy="300.68" r="2.5" fill="#1965b0"/>
+<circle cx="364.32" cy="318.17" r="2.5" fill="#1965b0"/>
+<circle cx="383.77" cy="335.63" r="2.5" fill="#1965b0"/>
+<circle cx="403.23" cy="353.04" r="2.5" fill="#1965b0"/>
+<circle cx="422.68" cy="370.34" r="2.5" fill="#1965b0"/>
+<circle cx="442.13" cy="387.45" r="2.5" fill="#1965b0"/>
+<circle cx="461.58" cy="404.17" r="2.5" fill="#1965b0"/>
+<circle cx="481.03" cy="420.17" r="2.5" fill="#1965b0"/>
+<circle cx="500.48" cy="434.91" r="2.5" fill="#1965b0"/>
+<circle cx="519.94" cy="447.66" r="2.5" fill="#1965b0"/>
+<path d="M 720 58 h 24" stroke="#1965b0" stroke-width="3"/>
+<text x="752" y="62">dichotomy</text>
+<polyline points="92.00,73.07 111.45,85.23 130.90,97.39 150.35,109.54 169.81,121.70 189.26,133.86 208.71,146.01 228.16,158.17 247.61,170.33 267.06,182.48 286.52,194.64 305.97,206.80 325.42,218.95 344.87,231.11 364.32,243.27 383.77,255.42 403.23,267.58 422.68,279.73 442.13,291.89 461.58,304.05 481.03,316.20 500.48,328.36 519.94,340.52 539.39,352.67 558.84,364.83 578.29,376.99 597.74,389.14 617.19,401.30 636.65,413.46 656.10,425.61 675.55,437.77 695.00,449.93" fill="none" stroke="#dc6b19" stroke-width="2"/>
+<circle cx="92.00" cy="73.07" r="2.5" fill="#dc6b19"/>
+<circle cx="111.45" cy="85.23" r="2.5" fill="#dc6b19"/>
+<circle cx="130.90" cy="97.39" r="2.5" fill="#dc6b19"/>
+<circle cx="150.35" cy="109.54" r="2.5" fill="#dc6b19"/>
+<circle cx="169.81" cy="121.70" r="2.5" fill="#dc6b19"/>
+<circle cx="189.26" cy="133.86" r="2.5" fill="#dc6b19"/>
+<circle cx="208.71" cy="146.01" r="2.5" fill="#dc6b19"/>
+<circle cx="228.16" cy="158.17" r="2.5" fill="#dc6b19"/>
+<circle cx="247.61" cy="170.33" r="2.5" fill="#dc6b19"/>
+<circle cx="267.06" cy="182.48" r="2.5" fill="#dc6b19"/>
+<circle cx="286.52" cy="194.64" r="2.5" fill="#dc6b19"/>
+<circle cx="305.97" cy="206.80" r="2.5" fill="#dc6b19"/>
+<circle cx="325.42" cy="218.95" r="2.5" fill="#dc6b19"/>
+<circle cx="344.87" cy="231.11" r="2.5" fill="#dc6b19"/>
+<circle cx="364.32" cy="243.27" r="2.5" fill="#dc6b19"/>
+<circle cx="383.77" cy="255.42" r="2.5" fill="#dc6b19"/>
+<circle cx="403.23" cy="267.58" r="2.5" fill="#dc6b19"/>
+<circle cx="422.68" cy="279.73" r="2.5" fill="#dc6b19"/>
+<circle cx="442.13" cy="291.89" r="2.5" fill="#dc6b19"/>
+<circle cx="461.58" cy="304.05" r="2.5" fill="#dc6b19"/>
+<circle cx="481.03" cy="316.20" r="2.5" fill="#dc6b19"/>
+<circle cx="500.48" cy="328.36" r="2.5" fill="#dc6b19"/>
+<circle cx="519.94" cy="340.52" r="2.5" fill="#dc6b19"/>
+<circle cx="539.39" cy="352.67" r="2.5" fill="#dc6b19"/>
+<circle cx="558.84" cy="364.83" r="2.5" fill="#dc6b19"/>
+<circle cx="578.29" cy="376.99" r="2.5" fill="#dc6b19"/>
+<circle cx="597.74" cy="389.14" r="2.5" fill="#dc6b19"/>
+<circle cx="617.19" cy="401.30" r="2.5" fill="#dc6b19"/>
+<circle cx="636.65" cy="413.46" r="2.5" fill="#dc6b19"/>
+<circle cx="656.10" cy="425.61" r="2.5" fill="#dc6b19"/>
+<circle cx="675.55" cy="437.77" r="2.5" fill="#dc6b19"/>
+<circle cx="695.00" cy="449.93" r="2.5" fill="#dc6b19"/>
+<path d="M 720 80 h 24" stroke="#dc6b19" stroke-width="3"/>
+<text x="752" y="84">golden</text>
+<polyline points="92.00,73.07 111.45,85.23 130.90,97.39 150.35,109.54 169.81,121.70 189.26,133.86 208.71,146.01 228.16,158.17 247.61,170.33 267.06,182.48 286.52,194.64 305.97,206.80 325.42,218.95 344.87,231.11 364.32,243.27 383.77,255.42 403.23,267.58 422.68,279.73 442.13,291.89 461.58,304.05 481.03,316.20 500.48,328.36 519.94,340.52 539.39,352.67 558.84,364.84 578.29,376.96 597.74,389.22 617.19,401.10 636.65,414.00 656.10,424.24 675.55,441.75" fill="none" stroke="#23934d" stroke-width="2"/>
+<circle cx="92.00" cy="73.07" r="2.5" fill="#23934d"/>
+<circle cx="111.45" cy="85.23" r="2.5" fill="#23934d"/>
+<circle cx="130.90" cy="97.39" r="2.5" fill="#23934d"/>
+<circle cx="150.35" cy="109.54" r="2.5" fill="#23934d"/>
+<circle cx="169.81" cy="121.70" r="2.5" fill="#23934d"/>
+<circle cx="189.26" cy="133.86" r="2.5" fill="#23934d"/>
+<circle cx="208.71" cy="146.01" r="2.5" fill="#23934d"/>
+<circle cx="228.16" cy="158.17" r="2.5" fill="#23934d"/>
+<circle cx="247.61" cy="170.33" r="2.5" fill="#23934d"/>
+<circle cx="267.06" cy="182.48" r="2.5" fill="#23934d"/>
+<circle cx="286.52" cy="194.64" r="2.5" fill="#23934d"/>
+<circle cx="305.97" cy="206.80" r="2.5" fill="#23934d"/>
+<circle cx="325.42" cy="218.95" r="2.5" fill="#23934d"/>
+<circle cx="344.87" cy="231.11" r="2.5" fill="#23934d"/>
+<circle cx="364.32" cy="243.27" r="2.5" fill="#23934d"/>
+<circle cx="383.77" cy="255.42" r="2.5" fill="#23934d"/>
+<circle cx="403.23" cy="267.58" r="2.5" fill="#23934d"/>
+<circle cx="422.68" cy="279.73" r="2.5" fill="#23934d"/>
+<circle cx="442.13" cy="291.89" r="2.5" fill="#23934d"/>
+<circle cx="461.58" cy="304.05" r="2.5" fill="#23934d"/>
+<circle cx="481.03" cy="316.20" r="2.5" fill="#23934d"/>
+<circle cx="500.48" cy="328.36" r="2.5" fill="#23934d"/>
+<circle cx="519.94" cy="340.52" r="2.5" fill="#23934d"/>
+<circle cx="539.39" cy="352.67" r="2.5" fill="#23934d"/>
+<circle cx="558.84" cy="364.84" r="2.5" fill="#23934d"/>
+<circle cx="578.29" cy="376.96" r="2.5" fill="#23934d"/>
+<circle cx="597.74" cy="389.22" r="2.5" fill="#23934d"/>
+<circle cx="617.19" cy="401.10" r="2.5" fill="#23934d"/>
+<circle cx="636.65" cy="414.00" r="2.5" fill="#23934d"/>
+<circle cx="656.10" cy="424.24" r="2.5" fill="#23934d"/>
+<circle cx="675.55" cy="441.75" r="2.5" fill="#23934d"/>
+<path d="M 720 102 h 24" stroke="#23934d" stroke-width="3"/>
+<text x="752" y="106">fibonacci</text>
+</g></svg>

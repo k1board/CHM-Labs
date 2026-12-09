@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="550" viewBox="0 0 920 550">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222" font-size="13">
+<text x="92" y="29" font-size="19">f6: length при общем бюджете</text>
+<path d="M 92.00 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 465.00 H 695" stroke="#e5e7eb"/>
+<text x="92.00" y="488" text-anchor="middle">9</text>
+<text x="83" y="469.00" text-anchor="end">5.4e-08</text>
+<path d="M 212.60 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 383.60 H 695" stroke="#e5e7eb"/>
+<text x="212.60" y="488" text-anchor="middle">15.2</text>
+<text x="83" y="387.60" text-anchor="end">1.7e-06</text>
+<path d="M 333.20 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 302.20 H 695" stroke="#e5e7eb"/>
+<text x="333.20" y="488" text-anchor="middle">21.4</text>
+<text x="83" y="306.20" text-anchor="end">5.6e-05</text>
+<path d="M 453.80 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 220.80 H 695" stroke="#e5e7eb"/>
+<text x="453.80" y="488" text-anchor="middle">27.6</text>
+<text x="83" y="224.80" text-anchor="end">0.0018</text>
+<path d="M 574.40 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 139.40 H 695" stroke="#e5e7eb"/>
+<text x="574.40" y="488" text-anchor="middle">33.8</text>
+<text x="83" y="143.40" text-anchor="end">0.059</text>
+<path d="M 695.00 58 V 465" stroke="#e5e7eb"/>
+<path d="M 92 58.00 H 695" stroke="#e5e7eb"/>
+<text x="695.00" y="488" text-anchor="middle">40</text>
+<text x="83" y="62.00" text-anchor="end">1.9</text>
+<path d="M 92 58 V 465 H 695" fill="none" stroke="#333"/>
+<text x="393.5" y="521" text-anchor="middle">N_f</text>
+<text x="22" y="261.5" transform="rotate(-90 22 261.5)" text-anchor="middle">length</text>
+<polyline points="92.00,73.07 286.52,92.06 695.00,109.56" fill="none" stroke="#1965b0" stroke-width="2"/>
+<circle cx="92.00" cy="73.07" r="2.5" fill="#1965b0"/>
+<circle cx="286.52" cy="92.06" r="2.5" fill="#1965b0"/>
+<circle cx="695.00" cy="109.56" r="2.5" fill="#1965b0"/>
+<path d="M 720 58 h 24" stroke="#1965b0" stroke-width="3"/>
+<text x="752" y="62">grid</text>
+<polyline points="92.00,89.30 286.52,170.45 675.55,332.75" fill="none" stroke="#dc6b19" stroke-width="2"/>
+<circle cx="92.00" cy="89.30" r="2.5" fill="#dc6b19"/>
+<circle cx="286.52" cy="170.45" r="2.5" fill="#dc6b19"/>
+<circle cx="675.55" cy="332.75" r="2.5" fill="#dc6b19"/>
+<path d="M 720 80 h 24" stroke="#dc6b19" stroke-width="3"/>
+<text x="752" y="84">dichotomy</text>
+<polyline points="111.45,108.22 305.97,220.89 695.00,446.23" fill="none" stroke="#23934d" stroke-width="2"/>
+<circle cx="111.45" cy="108.22" r="2.5" fill="#23934d"/>
+<circle cx="305.97" cy="220.89" r="2.5" fill="#23934d"/>
+<circle cx="695.00" cy="446.23" r="2.5" fill="#23934d"/>
+<path d="M 720 102 h 24" stroke="#23934d" stroke-width="3"/>
+<text x="752" y="106">golden</text>
+<polyline points="111.45,111.90 305.97,224.58 695.00,449.93" fill="none" stroke="#a13293" stroke-width="2"/>
+<circle cx="111.45" cy="111.90" r="2.5" fill="#a13293"/>
+<circle cx="305.97" cy="224.58" r="2.5" fill="#a13293"/>
+<circle cx="695.00" cy="449.93" r="2.5" fill="#a13293"/>
+<path d="M 720 124 h 24" stroke="#a13293" stroke-width="3"/>
+<text x="752" y="128">fibonacci</text>
+</g></svg>

@@ -1,0 +1,3 @@
+﻿iteration,a,b,length,evaluations,step_type,before_a,before_b,nodes,best_node
+0,-2.0,2.0,4.0,2,initial,,,,
+1,0.36408977556109745,0.3840399002493764,0.019950124688278947,402,grid,-2.0,2.0,402,0.3740648379052369

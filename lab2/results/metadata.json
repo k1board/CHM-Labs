@@ -1,0 +1,8 @@
+{
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "runs": 136,
+  "elapsed_seconds": 3.3656730000002426,
+  "external_libraries": [],
+  "plot_format": "SVG"
+}
