@@ -3,7 +3,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from analysis import SPECIES
-from plots import COLORS, GRID, INK, LABELS, ORANGE
+from plots import COLORS, GRID, INK, LABELS, BLUE
 
 
 def save_html(fig, path, title):
@@ -33,7 +33,7 @@ def compare_bins(c, folder):
         ]
         fig.add_trace(go.Bar(
             x=(edges[:-1] + edges[1:]) / 2, y=counts, width=np.diff(edges),
-            marker=dict(color=ORANGE, line=dict(color="white", width=1)),
+            marker=dict(color=BLUE, line=dict(color="white", width=1)),
             customdata=intervals,
             hovertemplate="Интервал %{customdata}<br>Наблюдений %{y}<extra></extra>",
         ), row=1, col=i)
@@ -66,7 +66,7 @@ def scatter(iris, folder):
 def heatmap(correlation, folder):
     x = [name.replace(" ", "<br>") for name in LABELS]
     fig = go.Figure(go.Heatmap(
-        x=x, y=LABELS, z=correlation.to_numpy(), zmin=-1, zmax=1, colorscale="RdBu",
+        x=x, y=LABELS, z=correlation.to_numpy(), zmin=-1, zmax=1, colorscale="RdBu_r",
         texttemplate="%{z:.2f}", textfont_size=19, colorbar=dict(title="r", dtick=0.5),
         hovertemplate="%{y}<br>%{x}<br>r = %{z:.5f}<extra></extra>",
     ))
