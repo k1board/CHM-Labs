@@ -1,2 +1,3 @@
 * text=auto eol=lf
 *.pdf binary
+lab3/plots/*.html -diff linguist-generated=true
